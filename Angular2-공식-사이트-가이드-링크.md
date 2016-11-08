@@ -22,13 +22,13 @@
 
 몇몇의 초기 페이지는 튜토리얼을 작성하고 명확하게 표시됩니다. 
 ## [[Overview]]
-## Architecture
-## Displaying Data
-## User Input
-## Forms
-## Dependency Injection
-## Template Syntax
-## Angular Cheat Sheet
-## Style Guide
-## Glossary
-## Change Log
+## [[Architecture]]
+## [[Displaying Data]]
+## [[User Input]]
+## [[Forms]]
+## [[Dependency Injection]]
+## [[Template Syntax]]
+## [[Angular Cheat Sheet]]
+## [[Style Guide]]
+## [[Glossary]]
+## [[Change Log]]
