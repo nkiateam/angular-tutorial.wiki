@@ -1,4 +1,5 @@
 다음 가이드는 https://angular.io/docs/ts/latest/guide/ 를 참고하였습니다.
+학습방법 외 각 세부항목은 제목을 클릭하시면 됩니다.
 
 # Guide
 ### 학습방법
