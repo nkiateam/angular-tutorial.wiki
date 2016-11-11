@@ -3,7 +3,7 @@
 
 # Guide
 ### 학습방법
-1. [Architecture](https://angular.io/docs/ts/latest/guide/architecture.html) 의 내용을 참조하여 큰 그림을 그린다.
+1. [Architecture](https://github.com/nkiateam/angular-tutorial/wiki/Architecture) 의 내용을 참조하여 큰 그림을 그린다.
 1. [QuickStart](https://angular.io/docs/ts/latest/quickstart.html)를 사용해본다. QuickStart는 Angular로 "Hello, World" 출력해보는 것이다. 이것을 통해 당신은 Angular app 을 작성하는데 필요한 라이브러리와 도구를 어떻게 설정하는지 확인할 수 있다.
 1. QuickStart를 끝까지 살펴보고, [Tutorial](https://angular.io/docs/ts/latest/tutorial/)의 Tour of Heroes를 실행하여 간단한 data-driven 앱을 빌드 해 본다. 이 앱은 응용프로그램의 분별있는 프로젝트 구조, 데이터 바인딩, master/detail, 서비스, 디펜던시 인젝션, 네비게이션, 원격 데이터 접근등의 핵심적인 속성들을 보여준다.
 1. [Displaying Data](https://angular.io/docs/ts/latest/guide/displaying-data.html)은 화면에 정보를 표시하는 방법에 대해 설명합니다.
