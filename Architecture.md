@@ -14,7 +14,7 @@ Angularized 마크 업을 사용하여 HTML 템플릿을 작성하고 이러한 
 
 The architecture diagram identifies the eight main building blocks of an Angular application:
 
-- ![Modules](https://angular.io/docs/ts/latest/guide/architecture.html#!#modules)
+- ![Modules](#modules)
 - Components
 - Templates
 - Metadata
@@ -22,3 +22,5 @@ The architecture diagram identifies the eight main building blocks of an Angular
 - Directives
 - Services
 - Dependency injection
+
+### Modules<a name="modules"></a>
