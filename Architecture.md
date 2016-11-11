@@ -122,7 +122,14 @@ import { BrowserModule } from '@angular/platform-browser';
 ```
 
 In the example of the simple root module above, the application module needs material from within that BrowserModule. To access that material, add it to the @NgModule metadata imports like this.
+```
+imports:      [ BrowserModule ],
+```
+In this way you're using both the Angular and JavaScript module systems together.
 
+It's easy to confuse the two systems because they share the common vocabulary of "imports" and "exports". Hang in there. The confusion yields to clarity with time and experience.
+
+Learn more from the Angular modules page.
 
 ### <a id="components"></a>Components
 ![](https://angular.io/resources/images/devguide/architecture/hero-component.png)
