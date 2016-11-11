@@ -27,7 +27,6 @@
 [Glossary](https://angular.io/docs/ts/latest/guide/glossary.html)는 Angular 개발자가 알고 있어야할 용어들을 정의합니다.
 [API Reference](https://angular.io/docs/ts/latest/api/)는 Angular 라이브러리의 모든 항목들을 살펴 볼 수 있습니다.
 
-## [[Overview]]
 ## [[Architecture]]
 ## [[Displaying Data]]
 ## [[User Input]]
