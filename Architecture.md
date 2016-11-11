@@ -24,7 +24,56 @@ The architecture diagram identifies the eight main building blocks of an Angular
 - [Dependency injection](#dependency_injection)
 
 ### <a id="modules"></a>Modules
+![](https://angular.io/resources/images/devguide/architecture/module.png)
+Angular apps are modular and Angular has its own modularity system called Angular modules or NgModules.
+
+Angular modules are a big deal. This page introduces modules; the Angular modules page covers them in depth.
+
+
+
+Every Angular app has at least one module, the root module, conventionally named AppModule.
+
+While the root module may be the only module in a small application, most apps have many more feature modules, each a cohesive block of code dedicated to an application domain, a workflow, or a closely related set of capabilities.
+
+An Angular module, whether a root or feature, is a class with an @NgModule decorator.
+
+Decorators are functions that modify JavaScript classes. Angular has many decorators that attach metadata to classes so that it knows what those classes mean and how they should work. Learn more about decorators on the web.
+
+NgModule is a decorator function that takes a single metadata object whose properties describe the module. The most important properties are:
+
+declarations - the view classes that belong to this module. Angular has three kinds of view classes: components, directives, and pipes.
+
+exports - the subset of declarations that should be visible and usable in the component templates of other modules.
+
+imports - other modules whose exported classes are needed by component templates declared in this module.
+
+providers - creators of services that this module contributes to the global collection of services; they become accessible in all parts of the app.
+
+bootstrap - the main application view, called the root component, that hosts all other app views. Only the root module should set this bootstrap property.
+
+Here's a simple root module:
+
+```
+app/app.module.ts
+COPY CODE
+import { NgModule }      from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+@NgModule({
+  imports:      [ BrowserModule ],
+  providers:    [ Logger ],
+  declarations: [ AppComponent ],
+  exports:      [ AppComponent ],
+  bootstrap:    [ AppComponent ]
+})
+export class AppModule { }
+```
+
+####Angular libraries
+![](https://angular.io/resources/images/devguide/architecture/library-module.png)
+
 ### <a id="components"></a>Components
+![](https://angular.io/resources/images/devguide/architecture/hero-component.png)
+
 ### <a id="templates"></a>Templates
 ### <a id="metadata"></a>Metadata
 ### <a id="data_binding"></a>Data binding
