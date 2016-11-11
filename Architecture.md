@@ -23,4 +23,4 @@ The architecture diagram identifies the eight main building blocks of an Angular
 - Services
 - Dependency injection
 
-### <a name="modules"></a>Modules
+### <a id="modules"></a>Modules
