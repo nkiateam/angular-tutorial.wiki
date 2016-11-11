@@ -67,9 +67,62 @@ import { BrowserModule } from '@angular/platform-browser';
 })
 export class AppModule { }
 ```
+The export of AppComponent is just to show how to export; it isn't actually necessary in this example. A root module has no reason to export anything because other components don't need to import the root module.
+
+Launch an application by bootstrapping its root module. During development you're likely to bootstrap the AppModule in a main.ts file like this one.
+
+```
+app/main.ts
+COPY CODE
+import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
+import { AppModule } from './app.module';
+
+platformBrowserDynamic().bootstrapModule(AppModule);
+```
+
+####Angular modules vs. JavaScript modules
+The Angular module — a class decorated with @NgModule — is a fundamental feature of Angular.
+
+JavaScript also has its own module system for managing collections of JavaScript objects. It's completely different and unrelated to the Angular module system.
+
+In JavaScript each file is a module and all objects defined in the file belong to that module. The module declares some objects to be public by marking them with the export key word. Other JavaScript modules use import statements to access public objects from other modules.
+
+```
+import { NgModule }     from '@angular/core';
+import { AppComponent } from './app.component';
+```
+
+```
+export class AppModule { }
+```
+
+Learn more about the JavaScript module system on the web.
+
+These are two different and complementary module systems. Use them both to write your apps.
+
 
 ####Angular libraries
 ![](https://angular.io/resources/images/devguide/architecture/library-module.png)
+Angular ships as a collection of JavaScript modules. You can think of them as library modules.
+
+Each Angular library name begins with the @angular prefix.
+
+You install them with the npm package manager and import parts of them with JavaScript import statements.
+
+
+
+For example, import Angular's Component decorator from the @angular/core library like this:
+
+```
+import { Component } from '@angular/core';
+```
+You also import Angular modules from Angular libraries using JavaScript import statements:
+```
+import { BrowserModule } from '@angular/platform-browser';
+```
+
+In the example of the simple root module above, the application module needs material from within that BrowserModule. To access that material, add it to the @NgModule metadata imports like this.
+
 
 ### <a id="components"></a>Components
 ![](https://angular.io/resources/images/devguide/architecture/hero-component.png)
