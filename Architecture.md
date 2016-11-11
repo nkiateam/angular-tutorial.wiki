@@ -25,7 +25,7 @@ The architecture diagram identifies the eight main building blocks of an Angular
 
 Learn these building blocks, and you're on your way.
 
-The code referenced on this page is available as a [live example](https://angular.io/resources/live-examples/architecture/ts/plnkr.html).
+ > The code referenced on this page is available as a [live example](https://angular.io/resources/live-examples/architecture/ts/plnkr.html).
 
 
 ### <a id="modules"></a>Modules
