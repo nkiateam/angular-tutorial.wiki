@@ -24,5 +24,10 @@ The architecture diagram identifies the eight main building blocks of an Angular
 - [Dependency injection](#dependency_injection)
 
 ### <a id="modules"></a>Modules
-### <a id="modules"></a>Modules
-### <a id="modules"></a>Modules
+### <a id="components"></a>Components
+### <a id="templates"></a>Templates
+### <a id="metadata"></a>Metadata
+### <a id="data_binding"></a>Data binding
+### <a id="directives"></a>Directives
+### <a id="services"></a>Services
+### <a id="dependency_injection"></a>Dependency injection
