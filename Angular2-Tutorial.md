@@ -1,8 +1,8 @@
-### [[00.Angular.md]]      (장문종)
-### [[01.Typescript.md]]   (정영태)
-### [[02.Getting Started.md]]   (안형로)
+### [[00.Angular]]      (장문종)
+### [[01.Typescriptd]]   (정영태)
+### [[02.Getting Started]]   (안형로)
 #### - Hello World
-### [[03.Architecture.md]]
+### [[03.Architecture]]
 ### [[ - Modules]]      (이현희)
 ### [[ - Components]]      (이화영)
 ### [[ - Templates]]      (최찬호)
