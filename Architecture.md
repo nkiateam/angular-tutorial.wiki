@@ -142,25 +142,86 @@ Learn more from the Angular modules page.
 ### <a id="templates"></a>Templates
 ### <a id="metadata"></a>Metadata
 ### <a id="databinding"></a>Data binding
-![](https://angular.io/resources/images/devguide/architecture/module.png)
-Angular apps are modular and Angular has its own modularity system called Angular modules or NgModules.
+프레임워크 없이 데이터 바인딩을 하는 경우 데이터 값을 HTML 컨트롤로 푸시하고
+사용자의 응답을 액션 및 값 업데이트로 변환해야 합니다.
+그러한 push/pull 로직을 직접 작성하는 것은 낡은 방식이며 오류 발생의 여지가 있습니다.
 
-
-
-만약 데이터 바인딩을 프레임워크 없이 사용한다면 
-데이터 값을 HTML 컨트롤로 푸시하고 사용자의 응답을 액션 및 값 업데이트로 변환해야 합니다.
-그러한 push/pull 로직을 직접 작성하는 것은 낡은 방식이며
-오류 발생의 여지가 있기 때문에 추천하지 않습니다.
+![](https://angular.io/resources/images/devguide/architecture/databinding.png)
 
 이에 Angular2는 템플릿 HTML일부에 바인딩 마크업을 추가하여 양쪽을 연결하고
 구성요소의 일부와 조율하는 메커니즘인 데이터 바인딩을 지원합니다.
-
-왼쪽의 다이어 그램에서 볼 수 있듯이 4가지 형태의 바인딩 구문이 있습니다.
+다이어 그램에서 볼 수 있듯이 4가지 형태의 바인딩 구문이 있습니다.
 각 양식은 DOM간의 양방향을 나타냅니다.
 
 아래 예제 템플릿에는 3가지 형식이 있습니다.
+app/hero-list.component.html (binding)
+<li>{{hero.name}}</li>
+<hero-detail [hero]="selectedHero"></hero-detail>
+<li (click)="selectHero(hero)"></li>
 
+{{hero.name}} : <li> 태그 내에 hero.name의 속성 값을 표출합니다.
+[hero] : selectedHero 값을 부모인 HeroListComponent에서 자식인 HeroDetailComponent의 hero 속성으로 전달합니다.
+(click) : 사용자가 hero를 클릭하면 이벤트 바인딩의 구성요소의 seelectHero 메서드를 호출합니다.
+
+양방향 데이터 바인딩은 ngModel 지시문을 사용하여 속성 및 이벤트 바인딩을 단일 표기법으로
+결합하는 중요한 4번째 형식입니다. 
+다음은 HeroDetailComponet 템플릿의 예제입니다.
+
+app/hero-detail.component.html (ngModel)
+<input [(ngModel)]="hero.name">
+
+양방향 바인딩에서 데이터 속성 값은 속성 바인딩과 마찬가지로 구성요소의 입력상자로 이동합니다.
+사용자의 변경사항은 구성요소로 다시 전달되어 이벤트 바인딩과 마찬가지로 등록 정보를 최신 값으로 재설정합니다.
+
+Angular는 모든 자식 구성요소를 통해 응용프로그램 구성요소 트리의 루트에서 
+Event Cycle마다 한 번 씩 모든 데이터 바인딩을 처리합니다.
+
+![](https://angular.io/resources/images/devguide/architecture/component-databinding.png)
+
+데이터 바인딩은 템플릿과 해당 구성요소간의 통신에서 중요한 역할을 합니다.
+부모 / 자식간의 데이터 바인딩은 부모 구성요소와 하위 구성 요소간의 통신에도 중요합니다.
 
 ### <a id="directives"></a>Directives
+https://angular.io/resources/images/devguide/architecture/directive.png
+Angular는 템플릿을 렌더링 할 때 지시어에 따라 DOM을 변환하는
+동적인 방식을 갖고 있습니다.
+
+지시문은 Metadata를 갖고 있는 클래스입니다.
+Typescript에서 @Directive 데코레이터를 적용하여 Metadata를 클래스에 첨부합니다.
+
+컴포넌트는 동적인 템플릿 구조를 갖고 있습니다.
+@Component 데코레이터는 실제로 템플릿 지향기능으로 확장된 @Deirective 데코레이터입니다.
+
+* Component는 기술적으로 동적인 방식이지만 아키텍처의 개요는 구성요소와 지시문을 구분합니다.
+
+지시어는 2가지의 종류로 구조 지시자와 속성 지시자로 분류됩니다.
+Attribute처럼 엘리먼트 태그 안에 사용되기도 하고 때로는 이름으로 표시되기도 하지만
+할당이나 바인딩의 대상으로 자주 등장하는 경향이 있습니다.
+
+1. 구조 지시문
+- DOM의 요소를 추가, 제거 및 교체하여 레이아웃 구조를 변경할 수 있습니다.
+예제 템플릿은 2가지 기본 구조 지시문을 사용합니다.
+
+app/hero-list.component.html (structural)
+<li *ngFor="let hero of heroes"></li>
+<hero-detail *ngIf="selectedHero"></hero-detail>
+
+ngFor : heroes목록에서 hero당 하나의 <li>를 생성하도록 명령합니다.
+ngIf : 선택된 hero가 있는 경우 HeroDetail의 구성요소가 포함됩니다.
+
+2. 속성 지시문
+- 기존 요소의 모양 또는 동작을 변경합니다. 템플릿 내에서는 정규 HTML속성처럼 보이므로 자체가 이름이 됩니다.
+양방향 데이터 바인딩을 구현하는 ngModel 지정문은 속성 지정문의 예제입니다.
+ngModel은 표시 값 속성을 설정하여 변경 이벤트에 응답하여 기존 요소(ex. <input>)의 행동을 변경합니다.
+
+app/hero-detail.component.html (ngModel)
+<input [(ngModel)]="hero.name">
+
+Angular에는 레이아웃 구조(ex: ngSwitch)를 변경하거나 DOM 요소 및 구성요소의 측면(ex: ngStyle, ngClass)을 수정하는
+몇 가지 지시문이 추가로 있습니다.
+
+물론 사용자 지정 지시어도 작성할 수 있습니다. HeroListComponent와 같은 구성요소는 사용자 지정 지시문의 한 종류입니다.
+
 ### <a id="services"></a>Services
 ### <a id="dependency_injection"></a>Dependency injection
+
