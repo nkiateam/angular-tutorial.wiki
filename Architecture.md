@@ -154,7 +154,9 @@ Learn more from the Angular modules page.
 각 양식은 DOM간의 양방향을 나타냅니다.
 
 아래 예제 템플릿에는 3가지 형식이 있습니다.
+
 app/hero-list.component.html (binding)
+
 &lt;li&gt;{{hero.name}}&lt;/li&gt;
 &lt;hero-detail [hero]="selectedHero""&gt;&lt;/hero-detail&gt;
 &lt;li (click)="selectHero(hero)"&gt;</li&gt;
@@ -168,6 +170,7 @@ app/hero-list.component.html (binding)
 다음은 HeroDetailComponet 템플릿의 예제입니다.
 
 app/hero-detail.component.html (ngModel)
+
 &lt;input [(ngModel)]="hero.name"&gt;
 
 양방향 바인딩에서 데이터 속성 값은 속성 바인딩과 마찬가지로 구성요소의 입력상자로 이동합니다.
@@ -182,7 +185,8 @@ Event Cycle마다 한 번 씩 모든 데이터 바인딩을 처리합니다.
 부모 / 자식간의 데이터 바인딩은 부모 구성요소와 하위 구성 요소간의 통신에도 중요합니다.
 
 ### <a id="directives"></a>Directives
-https://angular.io/resources/images/devguide/architecture/directive.png
+![](https://angular.io/resources/images/devguide/architecture/directive.png)
+
 Angular는 템플릿을 렌더링 할 때 지시어에 따라 DOM을 변환하는
 동적인 방식을 갖고 있습니다.
 
@@ -192,7 +196,7 @@ Typescript에서 @Directive 데코레이터를 적용하여 Metadata를 클래�
 컴포넌트는 동적인 템플릿 구조를 갖고 있습니다.
 @Component 데코레이터는 실제로 템플릿 지향기능으로 확장된 @Deirective 데코레이터입니다.
 
-* Component는 기술적으로 동적인 방식이지만 아키텍처의 개요는 구성요소와 지시문을 구분합니다.
+- Component는 동적인 방식이지만 아키텍처의 개요는 구성요소와 지시문을 구분합니다.
 
 지시어는 2가지의 종류로 구조 지시자와 속성 지시자로 분류됩니다.
 Attribute처럼 엘리먼트 태그 안에 사용되기도 하고 때로는 이름으로 표시되기도 하지만
@@ -203,6 +207,7 @@ Attribute처럼 엘리먼트 태그 안에 사용되기도 하고 때로는 이�
 예제 템플릿은 2가지 기본 구조 지시문을 사용합니다.
 
 app/hero-list.component.html (structural)
+
 &lt;li *ngFor="let hero of heroes"&gt;&lt;/li&gt;
 &lt;hero-detail *ngIf="selectedHero"&gt;&lt;/hero-detail&gt;
 
@@ -215,6 +220,7 @@ ngIf - 선택된 hero가 있는 경우 HeroDetail의 구성요소가 포함됩�
 ngModel은 표시 값 속성을 설정하여 변경 이벤트에 응답하여 기존 요소(ex. &lt;input"&gt;)의 행동을 변경합니다.
 
 app/hero-detail.component.html (ngModel)
+
 &lt;input [(ngModel)]="hero.name"&gt;
 
 
