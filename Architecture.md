@@ -155,11 +155,11 @@ Learn more from the Angular modules page.
 
 아래 예제 템플릿에는 3가지 형식이 있습니다.
 app/hero-list.component.html (binding)
-<li>{{hero.name}}</li>
-<hero-detail [hero]="selectedHero"></hero-detail>
-<li (click)="selectHero(hero)"></li>
+&lt;li&gt;{{hero.name}}&lt;/li&gt;
+&lt;hero-detail [hero]="selectedHero""&gt;&lt;/hero-detail&gt;
+&lt;li (click)="selectHero(hero)"&gt;</li&gt;
 
-{{hero.name}} : <li> 태그 내에 hero.name의 속성 값을 표출합니다.
+{{hero.name}} : &lt;li&gt; 태그 내에 hero.name의 속성 값을 표출합니다.
 [hero] : selectedHero 값을 부모인 HeroListComponent에서 자식인 HeroDetailComponent의 hero 속성으로 전달합니다.
 (click) : 사용자가 hero를 클릭하면 이벤트 바인딩의 구성요소의 seelectHero 메서드를 호출합니다.
 
@@ -168,7 +168,7 @@ app/hero-list.component.html (binding)
 다음은 HeroDetailComponet 템플릿의 예제입니다.
 
 app/hero-detail.component.html (ngModel)
-<input [(ngModel)]="hero.name">
+&lt;input [(ngModel)]="hero.name"&gt;
 
 양방향 바인딩에서 데이터 속성 값은 속성 바인딩과 마찬가지로 구성요소의 입력상자로 이동합니다.
 사용자의 변경사항은 구성요소로 다시 전달되어 이벤트 바인딩과 마찬가지로 등록 정보를 최신 값으로 재설정합니다.
@@ -203,8 +203,8 @@ Attribute처럼 엘리먼트 태그 안에 사용되기도 하고 때로는 이�
 예제 템플릿은 2가지 기본 구조 지시문을 사용합니다.
 
 app/hero-list.component.html (structural)
-<li *ngFor="let hero of heroes"></li>
-<hero-detail *ngIf="selectedHero"></hero-detail>
+&lt;li *ngFor="let hero of heroes"&gt;&lt;/li&gt;
+&lt;hero-detail *ngIf="selectedHero"&gt;&lt;/hero-detail&gt;
 
 ngFor : heroes목록에서 hero당 하나의 <li>를 생성하도록 명령합니다.
 ngIf : 선택된 hero가 있는 경우 HeroDetail의 구성요소가 포함됩니다.
@@ -215,7 +215,7 @@ ngIf : 선택된 hero가 있는 경우 HeroDetail의 구성요소가 포함됩�
 ngModel은 표시 값 속성을 설정하여 변경 이벤트에 응답하여 기존 요소(ex. <input>)의 행동을 변경합니다.
 
 app/hero-detail.component.html (ngModel)
-<input [(ngModel)]="hero.name">
+&lt;input [(ngModel)]="hero.name"&gt;
 
 Angular에는 레이아웃 구조(ex: ngSwitch)를 변경하거나 DOM 요소 및 구성요소의 측면(ex: ngStyle, ngClass)을 수정하는
 몇 가지 지시문이 추가로 있습니다.
