@@ -18,7 +18,7 @@ The architecture diagram identifies the eight main building blocks of an Angular
 - [Components](#components)
 - [Templates](#templates)
 - [Metadata](#metadata)
-- [Data binding](#data_binding)
+- [Data binding](#databinding)
 - [Directives](#directives)
 - [Services](#services)
 - [Dependency injection](#dependency_injection)
@@ -141,7 +141,12 @@ Learn more from the Angular modules page.
 
 ### <a id="templates"></a>Templates
 ### <a id="metadata"></a>Metadata
-### <a id="data_binding"></a>Data binding
+### <a id="databinding"></a>Data binding
+![](https://angular.io/resources/images/devguide/architecture/module.png)
+Angular apps are modular and Angular has its own modularity system called Angular modules or NgModules.
+
+
+
 만약 데이터 바인딩을 프레임워크 없이 사용한다면 
 데이터 값을 HTML 컨트롤로 푸시하고 사용자의 응답을 액션 및 값 업데이트로 변환해야 합니다.
 그러한 push/pull 로직을 직접 작성하는 것은 낡은 방식이며
