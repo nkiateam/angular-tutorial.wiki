@@ -159,9 +159,9 @@ app/hero-list.component.html (binding)
 &lt;hero-detail [hero]="selectedHero""&gt;&lt;/hero-detail&gt;
 &lt;li (click)="selectHero(hero)"&gt;</li&gt;
 
-{{hero.name}} : &lt;li&gt; 태그 내에 hero.name의 속성 값을 표출합니다.
-[hero] : selectedHero 값을 부모인 HeroListComponent에서 자식인 HeroDetailComponent의 hero 속성으로 전달합니다.
-(click) : 사용자가 hero를 클릭하면 이벤트 바인딩의 구성요소의 seelectHero 메서드를 호출합니다.
+{{hero.name}} - &lt;li&gt; 태그 내에 hero.name의 속성 값을 표출합니다.
+[hero] - selectedHero 값을 부모인 HeroListComponent에서 자식인 HeroDetailComponent의 hero 속성으로 전달합니다.
+(click) - 사용자가 hero를 클릭하면 이벤트 바인딩의 구성요소의 seelectHero 메서드를 호출합니다.
 
 양방향 데이터 바인딩은 ngModel 지시문을 사용하여 속성 및 이벤트 바인딩을 단일 표기법으로
 결합하는 중요한 4번째 형식입니다. 
@@ -206,16 +206,17 @@ app/hero-list.component.html (structural)
 &lt;li *ngFor="let hero of heroes"&gt;&lt;/li&gt;
 &lt;hero-detail *ngIf="selectedHero"&gt;&lt;/hero-detail&gt;
 
-ngFor : heroes목록에서 hero당 하나의 <li>를 생성하도록 명령합니다.
-ngIf : 선택된 hero가 있는 경우 HeroDetail의 구성요소가 포함됩니다.
+ngFor - heroes목록에서 hero당 하나의 <li>를 생성하도록 명령합니다.
+ngIf - 선택된 hero가 있는 경우 HeroDetail의 구성요소가 포함됩니다.
 
 2. 속성 지시문
 - 기존 요소의 모양 또는 동작을 변경합니다. 템플릿 내에서는 정규 HTML속성처럼 보이므로 자체가 이름이 됩니다.
 양방향 데이터 바인딩을 구현하는 ngModel 지정문은 속성 지정문의 예제입니다.
-ngModel은 표시 값 속성을 설정하여 변경 이벤트에 응답하여 기존 요소(ex. <input>)의 행동을 변경합니다.
+ngModel은 표시 값 속성을 설정하여 변경 이벤트에 응답하여 기존 요소(ex. &lt;input"&gt;)의 행동을 변경합니다.
 
 app/hero-detail.component.html (ngModel)
 &lt;input [(ngModel)]="hero.name"&gt;
+
 
 Angular에는 레이아웃 구조(ex: ngSwitch)를 변경하거나 DOM 요소 및 구성요소의 측면(ex: ngStyle, ngClass)을 수정하는
 몇 가지 지시문이 추가로 있습니다.
