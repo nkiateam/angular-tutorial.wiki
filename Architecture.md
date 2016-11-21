@@ -142,6 +142,20 @@ Learn more from the Angular modules page.
 ### <a id="templates"></a>Templates
 ### <a id="metadata"></a>Metadata
 ### <a id="data_binding"></a>Data binding
+만약 데이터 바인딩을 프레임워크 없이 사용한다면 
+데이터 값을 HTML 컨트롤로 푸시하고 사용자의 응답을 액션 및 값 업데이트로 변환해야 합니다.
+그러한 push/pull 로직을 직접 작성하는 것은 낡은 방식이며
+오류 발생의 여지가 있기 때문에 추천하지 않습니다.
+
+이에 Angular2는 템플릿 HTML일부에 바인딩 마크업을 추가하여 양쪽을 연결하고
+구성요소의 일부와 조율하는 메커니즘인 데이터 바인딩을 지원합니다.
+
+왼쪽의 다이어 그램에서 볼 수 있듯이 4가지 형태의 바인딩 구문이 있습니다.
+각 양식은 DOM간의 양방향을 나타냅니다.
+
+아래 예제 템플릿에는 3가지 형식이 있습니다.
+
+
 ### <a id="directives"></a>Directives
 ### <a id="services"></a>Services
 ### <a id="dependency_injection"></a>Dependency injection
