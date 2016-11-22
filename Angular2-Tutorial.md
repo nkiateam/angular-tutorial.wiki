@@ -4,7 +4,7 @@
 #### - Hello World
 ### [[03.Architecture]]
 ### [[ - Modules]]      (이현희)
-### [[ - Components]]      (이화영)
+### [[Components]]      (이화영)
 ### [[ - Templates]]      (최찬호)
 ### [[ - Metadata]]      (이화영)
 ### [[ - Data binding]]      (강동우)
