@@ -16,17 +16,18 @@ Angular 모듈이라 함은 루트나 기능 여부에 상관없이 @NgModule de
 NgModule은 모듈의 속성을 설명하는 단일 메타 데이터 객체를 가지고 있는 데코레이터 함수입니다.  가장 중요한 속성은 다음과 같습니다:
 
 
-declarations - 뷰 클래스에 해당하는 모듈. Angular 에서는 components, directives, and pipes 세가지 뷰 클래스가 있습니다.
+- declarations - 뷰 클래스에 해당하는 모듈. Angular 에서는 components, directives, and pipes 세가지 뷰 클래스가 있습니다.
 
-exports - 다른 모듈의 컴포넌트 템플릿에서 표시하고 사용할 수 있도록 하는 선언의 부분 집합.
+- exports - 다른 모듈의 컴포넌트 템플릿에서 표시하고 사용할 수 있도록 하는 선언의 부분 집합.
 
-imports - 다른 모듈에서 export된 클래스는 해당 모듈에서 컴포넌트 템플릿 선언이 필요합니다.
+- imports - 다른 모듈에서 export된 클래스는 해당 모듈에서 컴포넌트 템플릿 선언이 필요합니다.
 
-providers - [Service](https://angular.io/docs/ts/latest/guide/architecture.html#!#services)의 생성자는 서비스를의 모든 전역 콜렉션으로 생성하여 App의 모든 부분에서 액세스 할 수 있게 합니다.
+- providers - [Service](https://angular.io/docs/ts/latest/guide/architecture.html#!#services)의 생성자는 서비스를의 모든 전역 콜렉션으로 생성하여 App의 모든 부분에서 액세스 할 수 있게 합니다.
 
-bootstrap - 루트 컴포넌트라 불리는 메인 어플리케이션 뷰는 다른 모든 App의 뷰를 관리합니다. 오직 루트 모듈 만이 부트스트랩의 속성을 설정 하여야 합니다.
+- bootstrap - 루트 컴포넌트라 불리는 메인 어플리케이션 뷰는 다른 모든 App의 뷰를 관리합니다. 오직 루트 모듈 만이 부트스트랩의 속성을 설정 하여야 합니다.
 
-Here의 간단한 루트 모듈:
+
+#### Here의 간단한 루트 모듈:
 
 ```
 app/app.module.ts
