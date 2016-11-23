@@ -1,7 +1,6 @@
 ### [[00.Angular]]      (장문종)
 ### [[01.Typescriptd]]   (정영태)
 ### [[02.Getting Started]]   (안형로)
-#### - Hello World
 ### [[03.Architecture]]
 ### [[ - Modules]]      (이현희)
 ### [[ - Components]]      (이화영)
