@@ -13,13 +13,14 @@ Angular 모듈이라 함은 루트나 기능 여부에 상관없이 @NgModule de
 
 > 데코레이터라고 함은 JavaScript 클래스를 수정하는 함수입니다. Angular는 메타 데이터를 클래스에 첨부하는 데 사용되는 데코레이터가 많이 있으므로 클래스의 의미와 작동 방식을 알고 있어야 합니다. 웹의 [데코레이터](https://medium.com/google-developers/exploring-es7-decorators-76ecb65fb841#.fwtb1wv1e)에 대해 자세히 알아보십시오.
 
-NgModule is a decorator function that takes a single metadata object whose properties describe the module. The most important properties are:
+NgModule은 모듈의 속성을 설명하는 단일 메타 데이터 객체를 가지고 있는 데코레이터 함수입니다.  가장 중요한 속성은 다음과 같습니다:
 
-declarations - the view classes that belong to this module. Angular has three kinds of view classes: components, directives, and pipes.
 
-exports - the subset of declarations that should be visible and usable in the component templates of other modules.
+declarations - 뷰 클래스에 해당하는 모듈. Angular 에서는 components, directives, and pipes 세가지 뷰 클래스가 있습니다.
 
-imports - other modules whose exported classes are needed by component templates declared in this module.
+exports - 다른 모듈의 컴포넌트 템플릿에서 표시하고 사용할 수 있도록 하는 선언의 부분 집합.
+
+imports - 다른 모듈에서 export된 클래스는 해당 모듈에서 컴포넌트 템플릿 선언이 필요합니다.
 
 providers - creators of services that this module contributes to the global collection of services; they become accessible in all parts of the app.
 
