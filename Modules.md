@@ -22,11 +22,11 @@ exports - 다른 모듈의 컴포넌트 템플릿에서 표시하고 사용할 �
 
 imports - 다른 모듈에서 export된 클래스는 해당 모듈에서 컴포넌트 템플릿 선언이 필요합니다.
 
-providers - creators of services that this module contributes to the global collection of services; they become accessible in all parts of the app.
+providers - [Service](https://angular.io/docs/ts/latest/guide/architecture.html#!#services)의 생성자는 서비스를의 모든 전역 콜렉션으로 생성하여 App의 모든 부분에서 액세스 할 수 있게 합니다.
 
-bootstrap - the main application view, called the root component, that hosts all other app views. Only the root module should set this bootstrap property.
+bootstrap - 루트 컴포넌트라 불리는 메인 어플리케이션 뷰는 다른 모든 App의 뷰를 관리합니다. 오직 루트 모듈 만이 부트스트랩의 속성을 설정 하여야 합니다.
 
-Here's a simple root module:
+Here의 간단한 루트 모듈:
 
 ```
 app/app.module.ts
@@ -42,9 +42,9 @@ import { BrowserModule } from '@angular/platform-browser';
 })
 export class AppModule { }
 ```
-The export of AppComponent is just to show how to export; it isn't actually necessary in this example. A root module has no reason to export anything because other components don't need to import the root module.
+> 위의 AppComponent의 Export는 어떻게 Export되는지 보여주기 위한 것입니다. 실제로 사용할 때에는 이 예제처럼 사용하지 않아도 됩니다. 루트 모듈은 다른 컴포넌트에서 루트모듈을 import 하지 않아도 되기때문에 아무것도 내보 낼 필요가 없습니다.
 
-Launch an application by bootstrapping its root module. During development you're likely to bootstrap the AppModule in a main.ts file like this one.
+루트 모듈을 부트 스트랩하여 응용 프로그램을 시작하십시오. 개발하는 동안 AppModule에서 main.ts 파일로 부트 스트랩 할 수 필요가 있습니다.
 
 ```
 app/main.ts
@@ -56,11 +56,13 @@ platformBrowserDynamic().bootstrapModule(AppModule);
 ```
 
 ####Angular modules vs. JavaScript modules
-The Angular module — a class decorated with @NgModule — is a fundamental feature of Angular.
+The Angular module — @NgModule 로 데코레이트된 클래스 — 는 Angular의 가장 기본적인 기능입니다.
 
 JavaScript also has its own module system for managing collections of JavaScript objects. It's completely different and unrelated to the Angular module system.
+JavaScript는 또한 JavaScript 객체 컬렉션을 관리하기 위한 자체 모듈 시스템을 가지고 있지만 Angular 모듈 시스템과는 완전히 다른 점이 있습니다.
 
 In JavaScript each file is a module and all objects defined in the file belong to that module. The module declares some objects to be public by marking them with the export key word. Other JavaScript modules use import statements to access public objects from other modules.
+JavaScript에서 각 파일은 모듈이며 파일에 정의 된 모든 객체는 해당 모듈에 속합니다. 모듈은 일부 객체를 선언하기 위하여 public으로 표시하고 키워드를 export합니다. 다른 JavaScript 모듈은 import 문을 사용하여 다른 모듈의 공용 객체에 액세스합니다.
 
 ```
 import { NgModule }     from '@angular/core';
