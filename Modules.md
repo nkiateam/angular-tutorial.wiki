@@ -1,18 +1,17 @@
 ### <a id="modules"></a>Modules
 ![](https://angular.io/resources/images/devguide/architecture/module.png)
-Angular apps are modular and Angular has its own modularity system called Angular modules or NgModules.
 
-Angular modules are a big deal. This page introduces modules; the Angular modules page covers them in depth.
+Angular App는 모듈형으로 되어있고 Angular 모듈 또는 NgModules이라는 불리는 자체 모듈 시스템이 있습니다.
 
+Angular 모듈은 분량이 많습니다. 그래서 이 페이지에서는 모듈을 소개하고.  [ADVENCED > Angular Modules (NgModule)](https://angular.io/docs/ts/latest/guide/ngmodule.html) 페이지에서 좀 더 깊게 다룩겠습니다.
 
+모든 Angular App은 기존에 AppModule이라는 루트 모듈을 하나 이상 보유하고 있습니다.
 
-Every Angular app has at least one module, the root module, conventionally named AppModule.
+루트 모듈은 작은 응용 프로그램에서는 한 개의 모듈로 구성될 수 있지만, 대부분의 응용 프로그램에는 응용 프로그램 도메인, 워크 플로우 또는 밀접한 관계의 기능 등을 기준으로 결합된 코드들이 각각 모듈로 구성되어 있다.
 
-While the root module may be the only module in a small application, most apps have many more feature modules, each a cohesive block of code dedicated to an application domain, a workflow, or a closely related set of capabilities.
+Angular 모듈이라 함은 루트나 기능 여부에 상관없이 @NgModule decorator를 가지고 있는 클래스입니다.
 
-An Angular module, whether a root or feature, is a class with an @NgModule decorator.
-
-Decorators are functions that modify JavaScript classes. Angular has many decorators that attach metadata to classes so that it knows what those classes mean and how they should work. Learn more about decorators on the web.
+> 데코레이터라고 함은 JavaScript 클래스를 수정하는 함수입니다. Angular는 메타 데이터를 클래스에 첨부하는 데 사용되는 데코레이터가 많이 있으므로 클래스의 의미와 작동 방식을 알고 있어야 합니다. 웹의 [데코레이터](https://medium.com/google-developers/exploring-es7-decorators-76ecb65fb841#.fwtb1wv1e)에 대해 자세히 알아보십시오.
 
 NgModule is a decorator function that takes a single metadata object whose properties describe the module. The most important properties are:
 
