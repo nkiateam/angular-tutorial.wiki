@@ -1,24 +1,11 @@
 ## service
 ![](https://angular.io/resources/images/devguide/architecture/service.png)
 
-Service is a broad category encompassing any value, function, or feature that your application needs.
-
-Almost anything can be a service. A service is typically a class with a narrow, well-defined purpose. It should do something specific and do it well.
-
-
-Examples include:
-
--logging service
--data service
--message bus
--tax calculator
--application configuration
-
-There is nothing specifically Angular about services. Angular has no definition of a service. There is no service base class, and no place to register a service.
-
-Yet services are fundamental to any Angular application. Components are big consumers of services.
-
-Here's an example of a service class that logs to the browser console:
+Service는 어플리케이션이 필요한 값, 함수등을 결합한 것을 의미한다. 
+대부분의 것들은 서비스 대상이 될 수 있다. 서비스는 전통적으로 잘 정의된 목적을 가진 클래스이다. 특정한 일을 수행한다.
+서비스를 위해 Angular에 명시해야 할것은 없다. Angular는 서비스의 정의를 가지고 있지 않다. 서비스의 기본 클래스도 없고, 서비스를 등록해야할 장소도 없다.
+하지만 Angular 어플리케이션에서 서비스는 주요한 요소이다. Component는 서비스의 중요한 소비자이다.
+다음은 브라우저 콘솔에 로그를 출력하는 서비스의 예이다.
 
 ```
 app.logger.service.ts(class)
@@ -30,7 +17,7 @@ export class Logger {
 }
 ```
 
-Here's a HeroService that fetches heroes and returns them in a resolved Promise. The HeroService depends on the Logger service and another BackendService that handles the server communication grunt work.
+HeroSerivce는 히어로들을 가지고 와서 리턴을 하는 것이다. HeroService는 Logger 서비스와 또 다른 서버 통신을 처리하는 BackendService와 연관되어 있다.
 
 ```
 app.hero.service.ts(class)
@@ -52,12 +39,8 @@ export class HeroService {
 }
 ```
 
-Services are everywhere.
+서비스는 어디든지 있을 수 있다. 컴포넌트 클래스는 의존적이다. 그들은 서버로부터 데이터를 패치할 수 없고, 유저 입력을 검사할 수 없으며 콘솔에 로그를 찍지 않는다. 이러한 작업들을 서비스에 위임하자.
 
-Component classes should be lean. They don't fetch data from the server, validate user input, or log directly to the console. They delegate such tasks to services.
+컴포넌트의 작업은 유저 경험을 활성화하거나 아닐수도 있다. 컴포넌트는 view와 어플리케이션 로직간의 중개자이다. 좋은 컴포넌트는 프로퍼티의 표현과 데이터 바인딩을 위해서만 사용된다. 나머지 모든 것들은 서비스에 위임하자.
 
-A component's job is to enable the user experience and nothing more. It mediates between the view (rendered by the template) and the application logic (which often includes some notion of a model). A good component presents properties and methods for data binding. It delegates everything nontrivial to services.
-
-Angular doesn't enforce these principles. It won't complain if you write a "kitchen sink" component with 3000 lines.
-
-Angular does help you follow these principles by making it easy to factor your application logic into services and make those services available to components through dependency injection.
+Angular는 이러한 원칙을 강요하진 않는다. 그러나 그렇지 않으면 3000줄짜리 컴포넌트가 생길 것이다.
