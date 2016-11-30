@@ -26,4 +26,4 @@ export class HeroListComponent implements OnInit {
 }
 ```
 
-사용자가 어플리케이션을 사용함에 따라 Angular는 그에 맞는 컴포넌트들을 생성하고, 갱신, 삭제합니다. 또한 예제에서 선언된 `ngOnInit()`처럼 사용자의 어플리케이션은 선택적인 lifecycle hooks를 통하여 각 시점의 생명주기 안에서 행동을 취할 수 있습니다.
+사용자가 어플리케이션을 사용함에 따라 Angular는 그에 맞는 컴포넌트들을 생성하고, 갱신, 삭제합니다. 또한 예제에서 선언된 `ngOnInit()`처럼 사용자의 어플리케이션은 선택적인 [lifecycle hooks](https://angular.io/docs/ts/latest/guide/lifecycle-hooks.html)를 통하여 각 시점의 생명주기 안에서 행동을 취할 수 있습니다.
