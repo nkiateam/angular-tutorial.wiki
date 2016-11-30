@@ -59,11 +59,10 @@ platformBrowserDynamic().bootstrapModule(AppModule);
 ####Angular modules vs. JavaScript modules
 The Angular module — @NgModule 로 데코레이트된 클래스 — 는 Angular의 가장 기본적인 기능입니다.
 
-JavaScript also has its own module system for managing collections of JavaScript objects. It's completely different and unrelated to the Angular module system.
-JavaScript는 또한 JavaScript 객체 컬렉션을 관리하기 위한 자체 모듈 시스템을 가지고 있지만 Angular 모듈 시스템과는 완전히 다른 점이 있습니다.
+JavaScript는 JavaScript 객체의 컬렉션을 관리하기 위한 자체 모듈 시스템을 가지고 있지만 Angular의 모듈시스템과는 완전히 다른 점이 있습니다.
 
 In JavaScript each file is a module and all objects defined in the file belong to that module. The module declares some objects to be public by marking them with the export key word. Other JavaScript modules use import statements to access public objects from other modules.
-JavaScript에서 각 파일은 모듈이며 파일에 정의 된 모든 객체는 해당 모듈에 속합니다. 모듈은 일부 객체를 선언하기 위하여 public으로 표시하고 키워드를 export합니다. 다른 JavaScript 모듈은 import 문을 사용하여 다른 모듈의 공용 객체에 액세스합니다.
+JavaScript에서 각 파일은 모듈이며 파일에 정의된 모든 객체는 해당 모듈에 속합니다. 모듈은 일부 객체를 선언하기 위하여 public으로 표시하고 키워드를 export 합니다. 다른 JavaScript 모듈을 사용하기 위해 import문을 사용하여 다른 모듈의 공용 객체에 액세스합니다.
 
 ```
 import { NgModule }     from '@angular/core';
@@ -74,37 +73,38 @@ import { AppComponent } from './app.component';
 export class AppModule { }
 ```
 
-Learn more about the JavaScript module system on the web.
+Web상에서의 자바 스크립트 모듈 시스템에 대해 자세히 알아보십시오.
 
-These are two different and complementary module systems. Use them both to write your apps.
+이 두가지는 서로 다른 보완적인 모듈입니다. 두가지 모두를 사용하여 앱을 작성하시기 바랍니다.
 
 
 ####Angular libraries
 ![](https://angular.io/resources/images/devguide/architecture/library-module.png)
-Angular ships as a collection of JavaScript modules. You can think of them as library modules.
+Angular는 JavaScript 모듈의 컬렉션의 모음입니다. 당신의 이것들을 마치 라이브러리 모듈처럼 생각할 수 있습니다.
+각 Angular Library의 이름은 @angular이란 접두어로 시작합니다.
 
-Each Angular library name begins with the @angular prefix.
-
-You install them with the npm package manager and import parts of them with JavaScript import statements.
-
+npm 패키지 관리자를 사용하여 이들을 설치하고, JavaScript import문을 사용하여 그 중 일부를 가져와 사용합니다.
 
 
-For example, import Angular's Component decorator from the @angular/core library like this:
-
+예를 들어 Angular의 Component 데코레이터를 @ angular / core 라이브러리에서 다음과 같이 가져옵니다.
 ```
 import { Component } from '@angular/core';
 ```
-You also import Angular modules from Angular libraries using JavaScript import statements:
+
+JavaScript import 문을 사용하여 Angular 라이브러리에서 Angular 모듈을 가져옵니다.
 ```
 import { BrowserModule } from '@angular/platform-browser';
 ```
 
 In the example of the simple root module above, the application module needs material from within that BrowserModule. To access that material, add it to the @NgModule metadata imports like this.
+위의 간단한 root 모듈 예제에서 애플리케이션 모듈은 해당 BrowserModule 내부의 내용을 필요로 합니다. 
+해당 자료에 액세스하려면 @NgModule의 메타 데이터에 import를 추가하십시오.
 ```
 imports:      [ BrowserModule ],
 ```
-In this way you're using both the Angular and JavaScript module systems together.
+이러한 방법으로 Angular와 JavaScript 모듈 시스템을 함께 사용할 수 있습니다.
 
-It's easy to confuse the two systems because they share the common vocabulary of "imports" and "exports". Hang in there. The confusion yields to clarity with time and experience.
+두 시스템은 "imports"와 "exports"라는 공통 명령어를 사용하기 때문에 혼동하기 쉽습니다.
+이러한 혼동스러운 문제는 시간과 경험을 통해서만 해결이 가능합니다.
 
-Learn more from the Angular modules page.
+Angular Module 페이지에서 자세하기 알아보시기 바랍니다.
