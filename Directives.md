@@ -19,8 +19,11 @@ Attribute처럼 엘리먼트 태그 안에 사용되기도 하고 때로는 이�
 예제 템플릿은 2가지 기본 구조 지시문을 사용합니다.
 
 app/hero-list.component.html (structural)<br>
-&lt;li *ngFor="let hero of heroes"&gt;&lt;/li&gt;<br>
-&lt;hero-detail *ngIf="selectedHero"&gt;&lt;/hero-detail&gt;
+
+```
+<li *ngFor="let hero of heroes"></li><br>
+<hero-detail *ngIf="selectedHero"></hero-detail>
+```
 
 ngFor - heroes목록에서 hero당 하나의 &gt;li&lt;를 생성하도록 명령합니다.<br>
 ngIf - 선택된 hero가 있는 경우 HeroDetail의 구성요소가 포함됩니다.
@@ -31,7 +34,10 @@ ngIf - 선택된 hero가 있는 경우 HeroDetail의 구성요소가 포함됩�
 ngModel은 표시 값 속성을 설정하여 변경 이벤트에 응답하여 기존 요소(ex. &lt;input"&gt;)의 행동을 변경합니다.<br>
 
 app/hero-detail.component.html (ngModel)<br>
-&lt;input [(ngModel)]="hero.name"&gt;
+
+```
+<input [(ngModel)]="hero.name">
+```
 
 Angular에는 레이아웃 구조(ex: ngSwitch)를 변경하거나 DOM 요소 및 구성요소의 측면(ex: ngStyle, ngClass)을 <br>
 수정하는 몇 가지 지시문이 추가로 있습니다.<br>
