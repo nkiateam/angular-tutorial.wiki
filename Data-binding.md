@@ -12,9 +12,9 @@
 
 app/hero-list.component.html (binding)<br>
 ```
-&lt;li&gt;{{hero.name}}&lt;/li&gt;
-&lt;hero-detail [hero]="selectedHero""&gt;&lt;/hero-detail&gt;
-&lt;li (click)="selectHero(hero)"&gt;</li&gt;
+<li>{{hero.name}}</li>
+<hero-detail [hero]="selectedHero""></hero-detail>
+<li (click)="selectHero(hero)></li>
 ```
 {{hero.name}} - &lt;li&gt; 태그 내에 hero.name의 속성 값을 표출합니다.<br>
 [hero] - selectedHero 값을 부모인 HeroListComponent에서 자식인 HeroDetailComponent의 hero 속성으로 전달합니다.<br>
@@ -25,8 +25,9 @@ app/hero-list.component.html (binding)<br>
 다음은 HeroDetailComponet 템플릿의 예제입니다.<br>
 
 app/hero-detail.component.html (ngModel)<br>
-&lt;input [(ngModel)]="hero.name"&gt;
-
+```
+<input [(ngModel)]="hero.name">
+```
 양방향 바인딩에서 데이터 속성 값은 속성 바인딩과 마찬가지로 구성요소의 입력상자로 이동합니다.<br>
 사용자의 변경사항은 구성요소로 다시 전달되어 이벤트 바인딩과 마찬가지로 등록 정보를 최신 값으로 재설정합니다.<br>
 
