@@ -107,4 +107,4 @@ imports:      [ BrowserModule ],
 두 시스템은 "imports"와 "exports"라는 공통 명령어를 사용하기 때문에 혼동하기 쉽습니다.
 이러한 혼동스러운 문제는 시간과 경험을 통해서만 해결이 가능합니다.
 
-Angular Module 페이지에서 자세하기 알아보시기 바랍니다.
+[Angular Module](https://angular.io/docs/ts/latest/guide/ngmodule.html) 페이지에서 자세하기 알아보시기 바랍니다.
