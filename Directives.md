@@ -25,7 +25,7 @@ app/hero-list.component.html (structural)<br>
 <hero-detail *ngIf="selectedHero"></hero-detail>
 ```
 
-ngFor - heroes목록에서 hero당 하나의 &gt;li&lt;를 생성하도록 명령합니다.<br>
+ngFor - heroes목록에서 hero당 하나의 &lt;li&gt;를 생성하도록 명령합니다.<br>
 ngIf - 선택된 hero가 있는 경우 HeroDetail의 구성요소가 포함됩니다.
 
 2. 속성 지시문
