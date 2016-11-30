@@ -11,10 +11,11 @@
 아래 예제 템플릿에는 3가지 형식이 있습니다.<br>
 
 app/hero-list.component.html (binding)<br>
+```
 &lt;li&gt;{{hero.name}}&lt;/li&gt;
 &lt;hero-detail [hero]="selectedHero""&gt;&lt;/hero-detail&gt;
 &lt;li (click)="selectHero(hero)"&gt;</li&gt;
-
+```
 {{hero.name}} - &lt;li&gt; 태그 내에 hero.name의 속성 값을 표출합니다.<br>
 [hero] - selectedHero 값을 부모인 HeroListComponent에서 자식인 HeroDetailComponent의 hero 속성으로 전달합니다.<br>
 (click) - 사용자가 hero를 클릭하면 이벤트 바인딩의 구성요소의 seelectHero 메서드를 호출합니다.<br>
