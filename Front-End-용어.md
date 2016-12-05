@@ -7,6 +7,8 @@ NPM은 Node Package Management의 약자로 웹 애플리케이션에서 필요�
 MAVEN이나 GRADLE 정도로 생각하면 된다.
 
 ### ES6
+ES6는 ECMA Script6의 약자로 현재 우리가 브라우저에서 사용하는 자바스크립트의 표준의 버전명이다.
+아직 ES6 스펙을 브라우저들이 100% 지원하고 있지 않다. 
 
 ### Transpiler
 
