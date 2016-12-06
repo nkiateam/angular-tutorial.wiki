@@ -7,17 +7,17 @@
 ## 장점
 * 데이터를 단방향/양방향으로 바인딩 한다.
 
-[단방향 데이터 바인딩]
+>**[단방향 데이터 바인딩]**
 
-![](https://docs.angularjs.org/img/One_Way_Data_Binding.png)
+>![](https://docs.angularjs.org/img/One_Way_Data_Binding.png)
 
-[양방향 데이터 바인딩]
+>**[양방향 데이터 바인딩]**
 
-![](https://docs.angularjs.org/img/Two_Way_Data_Binding.png)
+>![](https://docs.angularjs.org/img/Two_Way_Data_Binding.png)
 
 * Directive를 통해 DOM을 동적으로 컨트롤
 
- li 를 동적으로 생성 구현 비교
+> **li 를 동적으로 생성 구현 비교**
 ```
 <div>
     <ul id="list">
@@ -28,7 +28,7 @@
 </div>
 ```
 
-[javascript 로 구현]
+>**[javascript 로 구현]**
 ```
 <div>
     <ul id="list"></ul>
@@ -46,7 +46,7 @@
 
 ```
 
-[directive 로 구현]
+>**[directive 로 구현]**
 ```
 <div>
     <ul id="list">
