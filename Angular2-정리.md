@@ -6,6 +6,7 @@
 
 ## 장점
 * 양방향/단방향 데이터 바인딩
+![](https://s3-us-west-2.amazonaws.com/s.cdpn.io/t-42/q1_2015_img1.png)
 * directive를 통해 DOM을 동적으로 컨트롤
 * 개발코드/디자인코드 분리
  * Javascript 코드와 HTML/CSS 코드 분리
