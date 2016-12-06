@@ -11,6 +11,7 @@
 
 ## 논란
 * Typescript 로 개발
+> declaration file
 
 ## 지켜볼 사항
 * 버전업에 대한 안정성(6개월 단위로 Major 업그레이드를 한다고 공개)
