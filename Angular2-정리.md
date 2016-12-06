@@ -33,19 +33,19 @@
 <div>
     <ul id="list"></ul>
 </div>
-
-<script type="text/javascript">
- 
-    for(var i=0; i<heroes.length; i++) {
-        var li = document.createElement("li");
-        
-        var element = document.getElementById("list");
-        element.appendChild(li);
-    }
-</script>
+>
+><script type="text/javascript">
+> 
+>    for(var i=0; i<heroes.length; i++) {
+>        var li = document.createElement("li");
+>        
+>        var element = document.getElementById("list");
+>        element.appendChild(li);
+>    }
+></script>
 ```
 
-[directive 로 구현]
+>**[directive 로 구현]**
 ```
 <div>
     <ul id="list">
