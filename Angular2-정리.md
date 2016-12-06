@@ -6,10 +6,12 @@
 
 ## 장점
 * 데이터를 단방향/양방향으로 바인딩 한다.
- - 단방향 데이터 바인딩
+
+ [단방향 데이터 바인딩]
 
 ![](https://docs.angularjs.org/img/One_Way_Data_Binding.png)
- - 양방향 데이터 바인딩
+
+ [양방향 데이터 바인딩]
 
 ![](https://docs.angularjs.org/img/Two_Way_Data_Binding.png)
 
