@@ -43,10 +43,9 @@
         element.appendChild(li);
     }
 </script>
-
 ```
 
->**[directive 로 구현]**
+[directive 로 구현]
 ```
 <div>
     <ul id="list">
