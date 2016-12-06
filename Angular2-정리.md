@@ -17,13 +17,13 @@
 
 * directive를 통해 DOM을 동적으로 컨트롤
 
-li 를 동적으로 생성 구현 비교
+ li 를 동적으로 생성 구현 비교
 ```
 <div>
     <ul id="list">
-        **<li>list1</li>**
-        **<li>list2</li>**
-        **<li>list3</li>**
+        <li>list1</li>
+        <li>list2</li>
+        <li>list3</li>
     </ul>
 </div>
 ```
