@@ -11,7 +11,11 @@
 
 ## 논란
 * Typescript 로 개발
-> declaration file
+  * Declaration File
+    * 라이브러리 명세서 파일(라이브러리가 어떤 클래스/변수/함수로 구성되어 있는지 선언한 파일)이며, 확장자는 .d.ts 이다.
+    * 외부 라이브러리를 사용하려면, Declaration File을 참조
+    * Declaration File 을 제공하지 않는 라이브러리를 사용해야 할 경우 직접 구현해야 함
+ * Javascript 기술향상에 도움이 안됨
 
 ## 지켜볼 사항
 * 버전업에 대한 안정성(6개월 단위로 Major 업그레이드를 한다고 공개)
