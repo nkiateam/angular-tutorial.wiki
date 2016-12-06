@@ -6,8 +6,9 @@
 
 ## 장점
 * 단방향/양방향 데이터 바인딩
-![](https://docs.angularjs.org/img/One_Way_Data_Binding.png)
-![](https://docs.angularjs.org/img/Two_Way_Data_Binding.png)
+
+![](https://docs.angularjs.org/img/One_Way_Data_Binding.png)![](https://docs.angularjs.org/img/Two_Way_Data_Binding.png)
+
 * directive를 통해 DOM을 동적으로 컨트롤
 * 개발코드/디자인코드 분리
  * Javascript 코드와 HTML/CSS 코드 분리
