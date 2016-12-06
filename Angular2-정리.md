@@ -15,7 +15,7 @@
 
 ![](https://docs.angularjs.org/img/Two_Way_Data_Binding.png)
 
-* directive를 통해 DOM을 동적으로 컨트롤
+* Directive를 통해 DOM을 동적으로 컨트롤
 
  li 를 동적으로 생성 구현 비교
 ```
