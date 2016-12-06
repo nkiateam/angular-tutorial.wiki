@@ -16,6 +16,45 @@
 ![](https://docs.angularjs.org/img/Two_Way_Data_Binding.png)
 
 * directive를 통해 DOM을 동적으로 컨트롤
+
+li 를 동적으로 생성 구현 비교
+```
+<div>
+    <ul id="list">
+        **<li>list1</li>**
+        **<li>list2</li>**
+        **<li>list3</li>**
+    </ul>
+</div>
+```
+
+[javascript 로 구현]
+```
+<div>
+    <ul id="list"></ul>
+</div>
+
+<script type="text/javascript">
+ 
+    for(var i=0; i<heroes.length; i++) {
+        var li = document.createElement("li");
+        
+        var element = document.getElementById("list");
+        element.appendChild(li);
+    }
+</script>
+
+```
+
+[directive 로 구현]
+```
+<div>
+    <ul id="list">
+        <li *ngFor="let hero of heroes"></li>
+    </ul>
+</div>
+```
+
 * 개발코드/디자인코드 분리
  * Javascript 코드와 HTML/CSS 코드 분리
 
